@@ -394,3 +394,5 @@ main>section:not([class]:not(.anchor))+section:not([class]:not(.anchor)){padding
 .cs-proof{margin:8px 0 28px}
 @media(max-width:860px){.res-grid{grid-template-columns:minmax(0,1fr)}.res-num{font-size:34px}}
 @media(max-width:520px){.audit-btns .btn{flex:1 1 100%;text-align:center}.res-card{padding:18px}}
+
+.brand img{width:42px;height:42px;flex:none}
