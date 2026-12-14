@@ -396,3 +396,5 @@ main>section:not([class]:not(.anchor))+section:not([class]:not(.anchor)){padding
 @media(max-width:520px){.audit-btns .btn{flex:1 1 100%;text-align:center}.res-card{padding:18px}}
 
 .brand img{width:42px;height:42px;flex:none}
+
+.res-sub{font-size:22px;margin:56px 0 6px}.res-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}.res-grid-3 .res-num{font-size:34px}.svc-proof{margin:24px 0 0;max-width:640px}.desk-photo{margin:28px 0;max-width:340px}.desk-photo img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}.desk-photo figcaption{font-size:13.5px;color:var(--muted);margin-top:8px}@media(max-width:980px){.res-grid-3{grid-template-columns:minmax(0,1fr)}}
